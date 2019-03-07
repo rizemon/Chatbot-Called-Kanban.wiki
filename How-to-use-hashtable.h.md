@@ -23,6 +23,7 @@ Node ** newHashTable = createHashTable();
 char * key = "hello";
 char * content = "hi";
 newHashTable = insertHashTable(newHashTable, key, content);
+// If the key already exists, the content is overwritten.
 ```
 
 ### Deleting from a hash table
