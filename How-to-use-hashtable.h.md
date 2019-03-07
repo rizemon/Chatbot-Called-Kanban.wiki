@@ -1,1 +1,48 @@
-TODO
+## How to use hashtable.h
+### Table of contents
+* Importing hashtable.h
+* Initialising a hash table
+* Inserting into a hash table
+* Deleting from a hash table
+* Finding from a hash table
+* Clearing a hash table
+
+### Importing hashtable.h
+```c
+#include "hashtable.h"
+```
+
+### Initialising a hash table
+```c
+Node ** newHashTable = createHashTable();
+```
+
+### Inserting into a hash table
+```c
+Node ** newHashTable = createHashTable();
+char * key = "hello";
+char * content = "hi";
+newHashTable = insertHashTable(newHashTable, key, content);
+```
+
+### Deleting from a hash table
+```c
+Node ** newHashTable = createHashTable();
+newHashTable = insertHashTable(newHashTable, "hello", "hi");
+newHashTable = deleteHashTable(newHashTable, "hello");
+```
+
+### Finding from a hash table
+```c
+Node ** newHashTable = createHashTable();
+newHashTable = insertHashTable(newHashTable, "hello", "hi");
+Node * found = findHashTable(newHashTable, "hello");
+// Refer to linkedlist.h on how to read and modify a Node.
+```
+
+### Clearing a hash table
+```c
+Node ** newHashTable = createHashTable();
+newHashTable = insertHashTable(newHashTable, "hello", "hi");
+newHashTable = clearHashTable(newHashTable);
+```
