@@ -20,16 +20,17 @@ KnowledgeBase * kb = createKnowledgeBase();
 ### Inserting into knowledge base
 ```c
 KnowledgeBase * kb = createKnowledgeBase();
-kb = insertKnowledgeBase(kb, "who", "SIT", "school");
-kb = insertKnowledgeBase(kb, "where", "SIT", "school");
-kb = insertKnowledgeBase(kb, "how", "SIT", "school");
+Node * newNode = createNode("SIT", "school");
+kb = insertKnowledgeBase(kb, "who", newNode);
+kb = insertKnowledgeBase(kb, "where", newNode);
+kb = insertKnowledgeBase(kb, "how", newNode);
 //Only intent of "who", "where", and "how" is accepted.
 ```
 
 ### Searching knowledge base
 ```c
 KnowledgeBase * kb = createKnowledgeBase();
-kb = insertKnowledgeBase(kb, "who", "SIT", "school");
+kb = insertKnowledgeBase(kb, "who", newNode);
 Node * found = searchKnowledgeBase(kb, "who", "SIT");
 // Refer to linkedlist.h on how to read and modify a Node.
 ```
