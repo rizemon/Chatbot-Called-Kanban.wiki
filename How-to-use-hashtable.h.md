@@ -20,23 +20,23 @@ Node ** newHashTable = createHashTable();
 ### Inserting into a hash table
 ```c
 Node ** newHashTable = createHashTable();
-char * key = "hello";
-char * content = "hi";
-newHashTable = insertHashTable(newHashTable, key, content);
+Node * newNode = createNode("hello", "hi");
+newHashTable = insertHashTable(newHashTable, newNode);
 // If the key already exists, the content is overwritten.
 ```
 
 ### Deleting from a hash table
 ```c
 Node ** newHashTable = createHashTable();
-newHashTable = insertHashTable(newHashTable, "hello", "hi");
+Node * newNode = createNode("hello", "hi");
+newHashTable = insertHashTable(newHashTable, newNode);
 newHashTable = deleteHashTable(newHashTable, "hello");
 ```
 
 ### Finding from a hash table
 ```c
 Node ** newHashTable = createHashTable();
-newHashTable = insertHashTable(newHashTable, "hello", "hi");
+newHashTable = insertHashTable(newHashTable, newNode);
 Node * found = findHashTable(newHashTable, "hello");
 // Refer to linkedlist.h on how to read and modify a Node.
 ```
@@ -44,6 +44,6 @@ Node * found = findHashTable(newHashTable, "hello");
 ### Clearing a hash table
 ```c
 Node ** newHashTable = createHashTable();
-newHashTable = insertHashTable(newHashTable, "hello", "hi");
+newHashTable = insertHashTable(newHashTable, newNode);
 newHashTable = clearHashTable(newHashTable);
 ```
