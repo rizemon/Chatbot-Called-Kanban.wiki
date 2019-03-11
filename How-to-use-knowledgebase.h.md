@@ -32,6 +32,11 @@ kb = insertKnowledgeBase(kb, "how", newNode);
 KnowledgeBase * kb = createKnowledgeBase();
 kb = insertKnowledgeBase(kb, "who", newNode);
 Node * found = searchKnowledgeBase(kb, "who", "SIT");
+if(found == NULL) {
+    //Unable to find node with "hello" key
+}else{
+    //Able to find node with "hello" key
+}
 // Refer to linkedlist.h on how to read and modify a Node.
 ```
 ### Clearing knowledge base
