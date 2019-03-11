@@ -83,18 +83,12 @@ head = addNode(head, newNode);
 Node * head = NULL;
 char content[256];
 head = addNode(head, createNode("hello", "hi"));
-
 Node * found = findNode(head, "hello");
-getNodeContent(found, content);
-printf("%s\n", content);
-
-Node * notfound = findNode(head, "goodbye");
-getNodeContent(notfound, content);
-printf("%s\n", content);
-
-// Output:
-// hi
-// 
+if(found == NULL) {
+    //Unable to find node with "hello" key
+}else{
+    //Able to find node with "hello" key
+}
 ```
 
 ### Deleting a node in a linked list
