@@ -38,6 +38,11 @@ newHashTable = deleteHashTable(newHashTable, "hello");
 Node ** newHashTable = createHashTable();
 newHashTable = insertHashTable(newHashTable, newNode);
 Node * found = findHashTable(newHashTable, "hello");
+if(found == NULL) {
+    //Unable to find node with "hello" key
+}else{
+    //Able to find node with "hello" key
+}
 // Refer to linkedlist.h on how to read and modify a Node.
 ```
 
